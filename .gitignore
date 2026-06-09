@@ -1,0 +1,20 @@
+# Secrets / Config
+activityservice/src/main/resources/application.yaml
+aiservice/src/main/resources/application.yaml
+gateway/src/main/resources/application.yaml
+userservice/src/main/resources/application.yaml
+
+fitness-frontend/src/authConfig.js
+
+# Environment files
+.env
+.env.*
+
+# Build folders
+target/
+node_modules/
+
+# IDE files
+.idea/
+.vscode/
+.DS_Store
